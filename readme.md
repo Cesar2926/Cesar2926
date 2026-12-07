@@ -21,7 +21,7 @@ Passionate about building scalable, structured, and maintainable server-side app
 [![My Skills](https://skillicons.dev/icons?i=.net,nestjs,nodejs,fastapi,postgres,docker)](https://skillicons.dev)
 
 ### Languages & Scripting
-[![My Skills](https://skillicons.dev/icons?i=c,python,c#,ts,bash)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=c,python,ts,bash)](https://skillicons.dev)
 
 ### Frontend
 [![My Skills](https://skillicons.dev/icons?i=react,tailwind,next)](https://skillicons.dev)
