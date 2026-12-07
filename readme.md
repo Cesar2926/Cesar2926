@@ -18,10 +18,10 @@ Passionate about building scalable, structured, and maintainable server-side app
 ## 🚀 Technologies & Tools
 
 ### Backend & Infrastructure
-[![My Skills](https://skillicons.dev/icons?i=spring,nestjs,nodejs,express,fastapi,django,postgres,docker)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=.net,nestjs,nodejs,fastapi,postgres,docker)](https://skillicons.dev)
 
 ### Languages & Scripting
-[![My Skills](https://skillicons.dev/icons?i=c,python,java,js,ts,go,bash)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=c,python,c#,ts,bash)](https://skillicons.dev)
 
 ### Frontend
 [![My Skills](https://skillicons.dev/icons?i=react,tailwind,next)](https://skillicons.dev)
